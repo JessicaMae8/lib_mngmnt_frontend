@@ -1,33 +1,167 @@
-# Getting Started with Create React App
+# Library Management System - Group 2
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive Library Management System built with React.js featuring User Access Control and Email Notifications.
 
-## Available Scripts
+## 🎯 Features Implemented
 
-In the project directory, you can run:
+### 🔐 User Access Control System
+- **Role-based Authentication**: Admin, Librarian, and Student roles
+- **Secure Login**: Password-protected access with role validation
+- **Session Management**: Persistent login sessions with localStorage
+- **Access Restrictions**: Different features based on user roles
 
-### `npm start`
+### 📚 Book Management System
+- **CRUD Operations**: Create, Read, Update, Delete books
+- **Book Inventory**: Track book quantities and availability
+- **Category Management**: Organize books by categories
+- **Search & Filter**: Advanced search by title, author, ISBN, and category
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 📖 Book Borrowing & Returning
+- **Borrow Books**: Students can borrow available books with due dates
+- **Return Books**: Easy return functionality with availability updates
+- **Due Date Tracking**: Custom due dates with overdue alerts
+- **Borrow History**: Track all borrowing transactions
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 📧 Email Notification System
+- **Borrow Notifications**: Email alerts when books are borrowed
+- **Return Notifications**: Confirmation emails for returned books
+- **Overdue Alerts**: Notifications for overdue books
+- **Mock Email Service**: Console-based email simulation
 
-### `npm test`
+### 👥 User Roles & Permissions
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+#### Admin User
+- Full system access
+- User management (planned)
+- System reports (planned)
+- Book management
+- All librarian features
 
-### `npm run build`
+#### Librarian User
+- Book management (add/edit/delete)
+- Borrowing records management
+- System reports (planned)
+- Book search
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+#### Student User
+- Book search and browsing
+- Book borrowing with due dates
+- View personal borrowed books
+- Return books
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd library-frontend
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Start the development server
+```bash
+npm start
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
+
+## 🔑 Demo Accounts
+
+| Role | Email | Password |
+|------|-------|----------|
+| Admin | admin@library.com | admin123 |
+| Librarian | librarian@library.com | lib123 |
+| Student | student@library.com | stu123 |
+
+## 📖 Sample Books Included
+
+The system comes pre-loaded with **8 real programming and computer science books** with their **actual cover images** from Amazon:
+
+1. **Introduction to Algorithms** - Thomas H. Cormen et al.
+2. **Clean Code: A Handbook of Agile Software Craftsmanship** - Robert C. Martin
+3. **The Pragmatic Programmer** - Andrew Hunt, David Thomas
+4. **Design Patterns: Elements of Reusable Object-Oriented Software** - Gang of Four
+5. **JavaScript: The Good Parts** - Douglas Crockford
+6. **Head First Design Patterns** - Eric Freeman, Elisabeth Robson
+7. **Code Complete: A Practical Handbook of Software Construction** - Steve McConnell
+8. **The Clean Coder: A Code of Conduct for Professional Programmers** - Robert C. Martin
+
+**All book covers are real images from actual published books!** 📚
+
+## 🏗️ Project Structure
+
+```
+src/
+├── components/
+│   └── Navigation.js          # Main navigation component
+├── pages/
+│   ├── Login.js              # Authentication page
+│   ├── Dashboard.js          # Role-based dashboard
+│   ├── BookManagement.js     # Book CRUD operations
+│   ├── BookSearch.js         # Book search and borrowing
+│   └── BorrowingSystem.js    # Student borrowing interface
+├── services/
+│   └── EmailService.js       # Email notification service
+├── utils/
+│   └── AuthContext.js        # Authentication context
+└── App.js                    # Main application component
+```
+
+## 🛠️ Technologies Used
+
+- **React.js** - Frontend framework
+- **CSS3** - Styling with modern design
+- **localStorage** - Client-side data persistence
+- **Context API** - State management
+- **Responsive Design** - Mobile-friendly interface
+
+## 📋 Core Requirements Met
+
+✅ **User Access Control** - Role-based authentication system
+✅ **Email Notifications** - Mock email service for transactions
+✅ **Book Management** - Complete CRUD operations
+✅ **Borrowing System** - Full borrow/return functionality
+✅ **Search Functionality** - Advanced book search
+✅ **Responsive UI** - Modern, mobile-friendly design
+
+## 🔄 Data Flow
+
+1. **Authentication**: Users login with role-based credentials
+2. **Authorization**: System validates permissions for each action
+3. **Book Operations**: CRUD operations with real-time updates
+4. **Borrowing**: Students borrow books with due date tracking
+5. **Notifications**: Email alerts for all transactions
+6. **Persistence**: All data stored in localStorage
+
+## 🧪 Testing
+
+```bash
+npm test
+```
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 🤝 Contributing
+
+This project was developed for Group 2's Library Management System requirements.
+
+## 📄 License
+
+This project is developed for educational purposes.
 
 ### `npm run eject`
 

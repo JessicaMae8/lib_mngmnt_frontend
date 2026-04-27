@@ -1,0 +1,219 @@
+.borrowing-system {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.borrowing-system h2 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.no-books {
+  text-align: center;
+  padding: 50px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.no-books p {
+  color: #666;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.borrowed-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.borrow-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.borrow-card:hover {
+  transform: translateY(-2px);
+}
+
+.borrow-card.overdue {
+  border-left: 5px solid #dc3545;
+  background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%);
+}
+
+.borrow-info h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.borrow-info p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.overdue-notice {
+  color: #dc3545;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.return-btn {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.return-btn:hover {
+  transform: scale(1.05);
+}
+
+.available-books-section h3 {
+  color: #333;
+  margin: 40px 0 20px 0;
+  text-align: center;
+}
+
+.available-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.book-borrow-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.book-info h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.book-info p {
+  margin: 3px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.borrow-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.borrow-controls label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.borrow-controls input {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.borrow-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.borrow-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+.borrow-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .borrowed-books,
+  .available-books {
+    grid-template-columns: 1fr;
+  }
+
+  .borrow-card {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .book-borrow-card {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .borrow-controls {
+    align-items: center;
+  }
+}
+
+/* Dark Mode Styles */
+body.dark-mode .borrowing-system {
+  background: #1a1a1a;
+}
+
+body.dark-mode .borrowing-header h1 {
+  color: #ffffff !important;
+}
+
+body.dark-mode .borrow-card,
+body.dark-mode .book-borrow-card {
+  background: #2a2a3a;
+  border: 1px solid #444;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .borrow-card h3,
+body.dark-mode .book-borrow-card h3,
+body.dark-mode .book-title {
+  color: #e0e0e0;
+}
+
+body.dark-mode .book-info {
+  color: #b0b0b0;
+}
+
+body.dark-mode .due-date {
+  color: #a0a0a0;
+}
+
+body.dark-mode .return-btn {
+  background: #667eea;
+  color: white;
+}
+
+body.dark-mode .borrow-section h2 {
+  color: #e0e0e0;
+}
